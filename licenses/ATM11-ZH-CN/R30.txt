@@ -1,0 +1,9 @@
+本简体中文补丁选用了下列作品中的译文及本地化资源。该作品及其改编部分按 CC BY-NC-SA 4.0 授权。
+All the Mods 10 简体中文汉化补丁 · 绿油油版 vR30 (ATM10 8.6)
+Copyright (C) 2026 星野夢華 (Hoshino Yumeka)。贡献者：0xyk3r。测试：十一月の风筝。
+https://github.com/chiba233/atm10-zh-cn/releases/tag/vR30
+上游致谢：BBSMC 汉化组、All the Mods 团队、各模组原作者、CFPA 社区和 Claude Fable 5。
+CFPAOrg / Minecraft-Mod-Language-Package https://github.com/CFPAOrg/Minecraft-Mod-Language-Package
+CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+改动：从 8.6 的模组译文中筛选与 ATM11 0.16.0-beta 兼容的文本，核对并更新术语、配方说明与书页链接。模组译文置于 zzatm11zhcc 及相关模组的语言文件中。客户端任务文本、部分 Patchouli、AE2 及其扩展的 GuideME 书页也含改编译文。这些改编译文适用相同的非商业性共享许可。其余本地化文本另行编写。
+本补丁独立制作。原作者保留版权，未为本次改编背书。
